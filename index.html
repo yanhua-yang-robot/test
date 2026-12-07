@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>静态测试页面</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #222;
+    }
 
+    .container {
+      max-width: 800px;
+      margin: 80px auto;
+      padding: 40px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: #666;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 24px;
+      border: none;
+      border-radius: 8px;
+      background: #1677ff;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0958d9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>静态网页测试</h1>
+    <p>如果你能看到这个页面，说明 index.html 已经可以正常加载。</p>
+    <button onclick="alert('测试成功！')">点击测试</button>
+  </div>
+</body>
+</html>
